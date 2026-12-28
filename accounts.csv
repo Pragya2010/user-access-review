@@ -1,0 +1,64 @@
+account_id,employee_id,application,access_level,account_status,last_login
+A001,E001,Google Workspace,admin,active,2026-12-17
+A002,E001,AWS,admin,active,2026-11-27
+A003,E001,Slack,admin,active,2026-12-23
+A004,E002,AWS,admin,active,2026-12-15
+A005,E002,GitHub,admin,active,2026-12-07
+A006,E002,Slack,write,active,2026-12-26
+A007,E003,GitHub,write,active,2026-12-25
+A008,E003,Jira,write,active,2026-08-06
+A009,E004,GitHub,write,active,2026-12-10
+A010,E004,Jira,write,active,2026-12-24
+A011,E005,GitHub,write,active,2026-12-16
+A012,E005,Jira,write,active,2026-12-09
+A013,E006,GitHub,write,active,2026-12-26
+A014,E006,Jira,write,active,2026-11-28
+A015,E007,GitHub,write,active,2026-12-11
+A016,E007,Jira,write,active,2026-12-21
+A017,E008,GitHub,write,active,2026-12-26
+A018,E008,Jira,write,active,2026-12-25
+A019,E009,GitHub,write,active,2026-12-14
+A020,E009,Jira,write,active,2026-12-14
+A021,E010,GitHub,write,disabled,2026-09-29
+A022,E010,Jira,write,disabled,2026-09-28
+A023,E011,Salesforce,admin,active,2026-12-25
+A024,E011,Slack,write,active,2026-12-10
+A025,E012,Salesforce,write,active,2026-12-14
+A026,E012,Slack,write,active,2026-12-26
+A027,E013,Salesforce,write,active,2026-12-01
+A028,E013,Slack,write,active,2026-12-09
+A029,E014,Salesforce,write,active,2026-12-24
+A030,E014,Slack,write,active,2026-11-27
+A031,E015,Salesforce,write,active,2026-12-20
+A032,E015,Slack,write,active,2026-12-07
+A033,E016,Salesforce,write,active,2026-12-07
+A034,E016,Slack,write,active,2026-12-09
+A035,E017,QuickBooks,write,active,2026-11-27
+A036,E017,Google Workspace,write,active,2026-12-26
+A037,E018,QuickBooks,write,active,2026-11-20
+A038,E018,Google Workspace,write,disabled,2026-11-08
+A039,E019,QuickBooks,write,active,2026-12-15
+A040,E019,Google Workspace,write,active,2026-12-26
+A041,E020,QuickBooks,write,active,2026-12-20
+A042,E020,Google Workspace,write,active,2026-12-26
+A043,E021,BambooHR,write,active,2026-12-10
+A044,E021,Google Workspace,write,active,2026-11-30
+A045,E022,BambooHR,write,active,2026-12-23
+A046,E022,Google Workspace,write,active,2026-12-18
+A047,E023,BambooHR,write,active,2026-12-14
+A048,E023,Google Workspace,write,active,2026-12-23
+A049,E024,Zendesk,write,active,2026-12-10
+A050,E024,Slack,write,active,2026-12-24
+A051,E025,Zendesk,write,active,2026-12-09
+A052,E025,Slack,write,active,2026-12-18
+A053,E026,Zendesk,write,disabled,2026-10-11
+A054,E026,Slack,write,disabled,2026-10-14
+A055,E027,Zendesk,write,active,2026-12-24
+A056,E027,Slack,write,active,2026-12-09
+A057,E028,HubSpot,write,active,2026-12-09
+A058,E028,Slack,write,active,2026-12-07
+A059,E029,HubSpot,write,active,2026-12-21
+A060,E029,Slack,write,active,2026-12-16
+A061,E030,HubSpot,write,active,2026-12-24
+A062,E030,Slack,write,active,2026-12-10
+A063,,Jira,write,active,2026-12-15

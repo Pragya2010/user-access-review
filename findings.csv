@@ -1,0 +1,6 @@
+account_id,employee_id,application,problem,severity,action,days_open
+A008,E003,Jira,Unused 90+ days,Medium,Confirm it is needed,
+A023,E011,Salesforce,Unjustified admin,High,Reduce access,
+A037,E018,QuickBooks,Leaver active,Critical,Disable now,44
+A037,E018,QuickBooks,Login after leaving,Critical,Disable and investigate,44
+A063,,Jira,No owner,High,Find an owner or disable,
